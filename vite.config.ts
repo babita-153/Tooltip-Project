@@ -12,7 +12,7 @@ export default defineConfig({
   },
   build: {
     lib: {
-      entry: path.resolve(__dirname, "src/main.tsx"),
+      entry: path.resolve(__dirname, "src/index.ts"),
       name: "EaseUI",
       fileName: (format) => `easeui.${format}.js`,
     },
